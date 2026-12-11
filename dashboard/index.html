@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Token Launch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>TOKEN LAUNCH RADAR</h1>
+    <p class="sub">Protocols that record no token yet, ranked by what a launch would be worth
+    if the record stayed as it is. Implied value is this board's claim, not a prediction.</p>
+  </div>
+  <div id="stats" class="stats"></div>
+</header>
+<section class="method" id="method"></section>
+<section class="controls">
+  <input id="q" type="search" placeholder="Search protocol…">
+  <select id="cat"><option value="">All categories</option></select>
+  <select id="tier">
+    <option value="">All tiers</option>
+    <option value="watchlist">House watchlist (≥ $50M)</option>
+    <option value="early">Early — below the floor</option>
+  </select>
+  <select id="sort">
+    <option value="implied">Sort: implied value</option>
+    <option value="tvl">Sort: TVL</option>
+    <option value="growth">Sort: 7d growth</option>
+    <option value="age">Sort: longest without a token</option>
+  </select>
+  <span id="count" class="count"></span>
+</section>
+<main>
+  <table id="board">
+    <thead><tr>
+      <th>#</th><th>Protocol</th><th>Category</th><th>Chains</th><th class="num">TVL</th>
+      <th class="num">7d</th><th class="num">No token for</th><th class="num">Peer ×</th>
+      <th class="num">Implied launch value</th><th></th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <aside id="detail"></aside>
+</main>
+<footer>Snapshot: DefiLlama via make.fun's sealed input. A protocol here records no token in
+that snapshot — that is not proof it has none. Farming steps are plans with costs, not advice;
+every position can lose money. Built for make.fun.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
